@@ -1,7 +1,6 @@
 import { Suspense } from "react"
 import { Canvas } from "@react-three/fiber"
-import { OrbitControls, Environment, useGLTF } from "@react-three/drei"
-import { Perf } from "r3f-perf"
+import { OrbitControls, useGLTF } from "@react-three/drei"
 
 const Manhattan = () => {
   const {scene} = useGLTF("/models/manhattan_optimized.glb")
@@ -11,7 +10,6 @@ const App = () => {
   return (
     <div style={{width: "100vw", height: "100vh"}}>
       <Canvas>
-        <Perf position="top-left"/>
         <ambientLight intensity={1} />
         
         <Suspense fallback={null}>
