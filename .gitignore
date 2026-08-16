@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Heavy raw 3D assets & download scripts
+manhattan_full.glb
+manhattan_heavy.glb
+public/manhattan_draco.glb
+download_full.py
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
